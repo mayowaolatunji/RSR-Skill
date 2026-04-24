@@ -19,5 +19,15 @@ In practice it lets you:
 
 ---
 
+## RSR Setup
 
-
+```
+git clone https://github.com/mayowaolatunji/RSR-Skill.git
+cd RSR-Skill
+bash setup.sh
+```
+setup.sh prompts for the sk_ key, validates it with a live API call, writes export CYFRIN_API_KEY=... to ~/.zshrc / ~/.bashrc, and confirms with a green tick. One-time only.
+Run the skill on any file from Claude Code:
+```
+/rsr path/to/your/program.rs
+```
